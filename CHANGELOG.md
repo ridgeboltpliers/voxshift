@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Real-time singing mode
 - Zero-shot voice cloning from 10 seconds of audio
 
+## 1.1.9 — 26 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Voice conversion warms up on start
+- Soundboard hotkeys work in fullscreen
+
 ## 1.1.8 — 25 December 2026
 
 A maintenance release.
